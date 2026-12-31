@@ -2,9 +2,9 @@
 class Fartlek < Formula
   desc "Terminal-based manager for self-hosted GitHub Actions runners"
   homepage "https://github.com/punkstar/fartlek"
-  url "https://github.com/punkstar/fartlek/releases/download/v1.0.0-alpha.2/fartlek-1.0.0-alpha.2-aarch64-apple-darwin.tar.gz"
-  version "1.0.0-alpha.2"
-  sha256 "38ee2fdab95a4624fb33a70f5218e55427352e844b2e39bda2a4434033d43a5e"
+  url "https://github.com/punkstar/fartlek/releases/download/v1.0.0-alpha.3/fartlek-1.0.0-alpha.3-aarch64-apple-darwin.tar.gz"
+  version "1.0.0-alpha.3"
+  sha256 "19cc1fc7b705acbffebb5d4e49ed383de1dbb0fc788a17cc27c4df6930d97455"
   license "MIT"
 
   depends_on arch: :arm64
